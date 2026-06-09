@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHEVA — Day Seven, Every Day</title>
+  <meta name="description" content="SHEVA, rooftop israélien et oriental entre Tel Aviv et Biarritz. Challa fraîche faite maison le jour, mezze à partager au coucher du soleil. Plein d'amour, plein de goût.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="SHEVA — Day Seven, Every Day">
+  <meta property="og:description" content="Challa fraîche le jour, mezze en rooftop le soir. Plein d'amour, plein de goût.">
+  <meta property="og:image" content="assets/images/logo/sheva-logo.svg"><!-- TODO: image OG dédiée 1200x630 -->
+
+  <link rel="icon" href="assets/images/nomi/nomi-head.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+
+  <!-- Schema.org Restaurant -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "SHEVA",
+    "slogan": "Day Seven, Every Day",
+    "servesCuisine": ["Israélienne", "Méditerranéenne", "Orientale"],
+    "priceRange": "€€",
+    "openingHours": ["Mo-Su 10:00-16:00", "Mo-Su 18:00-00:00"],
+    "image": "assets/images/logo/sheva-logo.svg",
+    "description": "Rooftop israélien et oriental. Challa fraîche le jour, mezze le soir."
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div id="loader" aria-hidden="true">
+    <img src="assets/images/nomi/nomi-full-body.svg" alt="">
+    <div class="loader-bar"><span></span></div>
+    <p data-i18n="loading">Challa en préparation…</p>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav">
+    <a class="nav-logo" href="index.html" aria-label="Accueil SHEVA">
+      <img src="assets/images/logo/sheva-logo.svg" alt="SHEVA">
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links">
+      <a href="notre-histoire.html" data-i18n="nav_histoire">Notre Histoire</a>
+      <a href="menu.html" data-i18n="nav_menu">Le Menu</a>
+      <a href="reservations.html" data-i18n="nav_reservations">Réservations</a>
+      <a href="galerie.html" data-i18n="nav_galerie">Galerie</a>
+      <div class="lang-toggle" role="group" aria-label="Langue">
+        <button data-lang="fr">FR</button><span aria-hidden="true">/</span><button data-lang="en">EN</button>
+      </div>
+      <a href="reservations.html" class="btn btn-primary"><img class="nomi-icon" src="assets/images/nomi/nomi-head.svg" alt=""><span data-i18n="nav_reserver">Réserver</span> →</a>
+      <img class="nav-mobile-nomi" src="assets/images/nomi/nomi-full-body.svg" alt="">
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1 class="hero-logo">SHEVA</h1>
+          <p class="hero-slogan script" data-i18n="hero_slogan">Day Seven, Every Day</p>
+          <p class="lead" data-i18n="hero_intro">Un rooftop israélien et oriental, entre Tel Aviv et Biarritz. La challa fraîche le jour, les mezze au coucher du soleil.</p>
+          <div class="hero-cta" style="margin-top:2rem">
+            <a href="reservations.html" class="btn btn-primary"><img class="nomi-icon" src="assets/images/nomi/nomi-head.svg" alt=""><span data-i18n="cta_reserver_table">Réserver une table</span></a>
+            <a href="menu.html" class="btn btn-outline" data-i18n="cta_voir_menu">Voir le menu</a>
+          </div>
+        </div>
+        <div class="hero-nomi-wrap">
+          <!-- miettes CSS (hero uniquement) -->
+          <span class="crumb"></span><span class="crumb"></span><span class="crumb"></span><span class="crumb"></span>
+          <img class="hero-nomi nomi-float" src="assets/images/nomi/nomi-full-body.svg" alt="Nomi, la mascotte gourmande de Sheva, croque sa challa">
+        </div>
+      </div>
+      <a href="#concept" class="scroll-arrow" aria-label="Défiler vers le bas">↓</a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track"><span data-i18n="marquee">CHALLA FRAÎCHE · MEZZE DU SOIR · SHABBAT MOOD · ROOFTOP · NOMI APPROUVE ✓ · DAY SEVEN · FAIT MAISON ·</span><span data-i18n="marquee">CHALLA FRAÎCHE · MEZZE DU SOIR · SHABBAT MOOD · ROOFTOP · NOMI APPROUVE ✓ · DAY SEVEN · FAIT MAISON ·</span></div>
+    </div>
+
+    <!-- ============ CONCEPT (3 colonnes) ============ -->
+    <section class="section bg-creme" id="concept">
+      <div class="container">
+        <h2 class="text-center reveal" data-i18n="concept_title">Deux temps dans la journée</h2>
+        <div class="grid grid-3" style="margin-top:3rem">
+          <div class="concept-col reveal">
+            <img class="nomi-wink" src="assets/images/nomi/nomi-chill.svg" alt="Nomi en mode chill">
+            <h3 data-i18n="concept_1_title">Le midi, snack à la challa</h3>
+            <p data-i18n="concept_1_desc">De 10h à 16h, compose ton sandwich dans une challa fraîche faite maison chaque matin.</p>
+          </div>
+          <div class="concept-col reveal">
+            <img class="nomi-wink" src="assets/images/nomi/nomi-regale.svg" alt="Nomi régalé">
+            <h3 data-i18n="concept_2_title">Le soir, mezze en rooftop</h3>
+            <p data-i18n="concept_2_desc">Plateaux à partager, lumières chaudes et coucher de soleil sur les toits.</p>
+          </div>
+          <div class="concept-col reveal">
+            <img class="nomi-wink" src="assets/images/nomi/nomi-pur-plaisir.svg" alt="Nomi, un pur plaisir">
+            <h3 data-i18n="concept_3_title">Le Salon Neshama</h3>
+            <p data-i18n="concept_3_desc">Une table unique, cachée, pour une expérience gastronomique immersive.</p>
+            <span class="tag" data-i18n="tag_reservation" style="margin-top:.8rem;display:inline-block">Sur réservation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LA CHALLA (pleine largeur) ============ -->
+    <!-- TODO: remplacer le fond .fullwidth-photo par une vraie photo de challa dorée -->
+    <section class="fullwidth-photo">
+      <div class="container reveal">
+        <p class="eyebrow">La challa</p>
+        <h2 data-i18n="challa_title">Pas une baguette. Pas une brioche. La challa.</h2>
+        <p class="lead" style="color:var(--creme);margin:1rem 0 2rem" data-i18n="challa_desc">Ce pain tressé, brioché, légèrement doré que les familles juives préparent depuis des générations. Chez nous, elle est faite fraîche chaque matin — le cœur de Sheva.</p>
+        <a href="menu.html" class="btn btn-miel"><span data-i18n="challa_cta">Compose le tien →</span></a>
+      </div>
+    </section>
+
+    <!-- ============ SANDWICHS PHARES ============ -->
+    <section class="section bg-pale">
+      <div class="container">
+        <h2 class="text-center reveal" data-i18n="signatures_title">Nos sandwichs signatures</h2>
+        <div class="grid grid-4" style="margin-top:3rem">
+          <article class="card reveal">
+            <div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Nomi"><!-- TODO: photo réelle --><img class="card-nomi" src="assets/images/nomi/nomi-regale.svg" alt=""></div>
+            <div class="card-body"><h3>Le Nomi</h3><p class="compo">Challa nature · houmous · aubergine confite · œuf mollet · zaatar</p><span class="price">9,50 €</span></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Shabbat King"><!-- TODO: photo réelle --><img class="card-nomi" src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""></div>
+            <div class="card-body"><h3>Le Shabbat King</h3><p class="compo">Challa sésame · poulet rôti · poivrons grillés · feta · tahini</p><span class="price">11,50 €</span></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Rooftop"><!-- TODO: photo réelle --><img class="card-nomi" src="assets/images/nomi/nomi-chill.svg" alt=""></div>
+            <div class="card-body"><h3>Le Rooftop</h3><p class="compo">Challa zaatar · feta · tomates confites · basilic · citron confit · roquette</p><span class="price">10 €</span></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Neshama"><!-- TODO: photo réelle --><img class="card-nomi" src="assets/images/nomi/nomi-marche.svg" alt=""></div>
+            <div class="card-body"><h3>Le Neshama</h3><p class="compo">Challa pistache · labneh · betterave rôtie · grenade · menthe · miel</p><span class="price">10,50 €</span></div>
+          </article>
+        </div>
+        <div class="text-center" style="margin-top:2.5rem"><a href="menu.html" class="btn btn-outline" data-i18n="cta_voir_menu">Voir le menu</a></div>
+      </div>
+    </section>
+
+    <!-- ============ AMBIANCE (grille photo) ============ -->
+    <section class="section bg-creme">
+      <div class="container">
+        <h2 class="text-center reveal" data-i18n="ambiance_title">L'ambiance Sheva</h2>
+        <div class="grid grid-3" style="margin-top:3rem">
+          <!-- TODO: remplacer par photos réelles (mots-clés Unsplash : rooftop, mezze, sunset, challa) -->
+          <div class="photo reveal" style="aspect-ratio:1"><img loading="lazy" src="https://source.unsplash.com/600x600/?rooftop,sunset" alt="Rooftop au coucher du soleil"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+          <div class="photo reveal" style="aspect-ratio:1"><img loading="lazy" src="https://source.unsplash.com/600x600/?mezze,food" alt="Mezze à partager"><div class="photo-overlay"><img src="assets/images/nomi/nomi-regale.svg" alt=""><span class="photo-bubble" data-i18n="bubble_valide">Je valide !</span></div></div>
+          <div class="photo reveal" style="aspect-ratio:1"><img loading="lazy" src="https://source.unsplash.com/600x600/?challah,bread" alt="Challa dorée"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+          <div class="photo reveal" style="aspect-ratio:1"><img loading="lazy" src="https://source.unsplash.com/600x600/?hummus,plate" alt="Houmous maison"><div class="photo-overlay"><img src="assets/images/nomi/nomi-regale.svg" alt=""><span class="photo-bubble" data-i18n="bubble_valide">Je valide !</span></div></div>
+          <div class="photo reveal" style="aspect-ratio:1"><img loading="lazy" src="https://source.unsplash.com/600x600/?terrace,restaurant" alt="Terrasse"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+          <div class="photo reveal" style="aspect-ratio:1"><img loading="lazy" src="https://source.unsplash.com/600x600/?telaviv,sea" alt="Ambiance méditerranéenne"><div class="photo-overlay"><img src="assets/images/nomi/nomi-regale.svg" alt=""><span class="photo-bubble" data-i18n="bubble_valide">Je valide !</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CITATION ============ -->
+    <section class="quote">
+      <p class="reveal" data-i18n="quote_home">Chez Sheva, on célèbre le jour 7. Celui où l'on ralentit, où l'on partage, où l'on savoure vraiment.</p>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/images/logo/sheva-logo.svg" alt="SHEVA" style="filter:brightness(0) invert(1);height:42px">
+        <p style="margin-top:1rem" data-i18n="footer_address">Adresse à venir — TODO</p>
+        <p class="footer-signature script" data-i18n="footer_signature">Plein d'amour, plein de goût. ♥</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_horaires">Horaires</h4>
+        <p data-i18n="footer_hours_day">Snack challa : 10h – 16h</p>
+        <p data-i18n="footer_hours_eve">Rooftop & mezze : 18h – minuit</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_suivez">Suivez-nous</h4>
+        <!-- TODO: liens réseaux réels -->
+        <p><a href="#">Instagram @sheva.bakery</a></p>
+        <p><a href="#">TikTok</a></p>
+        <h4 style="margin-top:1.2rem" data-i18n="footer_contact">Contact</h4>
+        <p><a href="mailto:hello@sheva.com">hello@sheva.com</a><!-- TODO: email réel --></p>
+      </div>
+      <div style="display:flex;align-items:flex-end"><img class="footer-nomi" src="assets/images/nomi/nomi-marche.svg" alt="Nomi"></div>
+    </div>
+    <div class="footer-bottom">© 2026 SHEVA — Noah Touati &amp; Alexandra Benguigui · Day Seven, Every Day</div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

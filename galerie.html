@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie — SHEVA</title>
+  <meta name="description" content="Un avant-goût de l'univers Sheva : sandwichs, ambiance rooftop, équipe et coucher de soleil.">
+  <meta property="og:title" content="Galerie — SHEVA">
+  <meta property="og:description" content="Un avant-goût de l'univers Sheva.">
+  <link rel="icon" href="assets/images/nomi/nomi-head.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><img src="assets/images/nomi/nomi-full-body.svg" alt=""><div class="loader-bar"><span></span></div><p data-i18n="loading">Challa en préparation…</p></div>
+
+  <header class="nav">
+    <a class="nav-logo" href="index.html" aria-label="Accueil SHEVA"><img src="assets/images/logo/sheva-logo.svg" alt="SHEVA"></a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links">
+      <a href="notre-histoire.html" data-i18n="nav_histoire">Notre Histoire</a>
+      <a href="menu.html" data-i18n="nav_menu">Le Menu</a>
+      <a href="reservations.html" data-i18n="nav_reservations">Réservations</a>
+      <a href="galerie.html" aria-current="page" data-i18n="nav_galerie">Galerie</a>
+      <div class="lang-toggle" role="group" aria-label="Langue"><button data-lang="fr">FR</button><span aria-hidden="true">/</span><button data-lang="en">EN</button></div>
+      <a href="reservations.html" class="btn btn-primary"><img class="nomi-icon" src="assets/images/nomi/nomi-head.svg" alt=""><span data-i18n="nav_reserver">Réserver</span> →</a>
+      <img class="nav-mobile-nomi" src="assets/images/nomi/nomi-full-body.svg" alt="">
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h1 data-i18n="galerie_hero_title">Galerie</h1>
+      <p class="lead" style="margin:1rem auto 0" data-i18n="galerie_hero_sub">Un avant-goût de l'univers Sheva.</p>
+    </section>
+
+    <section class="section bg-creme" style="padding-top:1rem">
+      <div class="container">
+        <div class="filters">
+          <button class="tab active" data-filter="all" data-i18n="filter_all">Tout</button>
+          <button class="tab" data-filter="sandwichs" data-i18n="filter_sandwichs">Sandwichs</button>
+          <button class="tab" data-filter="ambiance" data-i18n="filter_ambiance">Ambiance</button>
+          <button class="tab" data-filter="equipe" data-i18n="filter_equipe">Équipe</button>
+          <button class="tab" data-filter="rooftop" data-i18n="filter_rooftop">Rooftop</button>
+        </div>
+
+        <!-- TODO: remplacer toutes les images par des photos réelles (WebP + JPG) -->
+        <div class="masonry">
+          <div class="photo" data-cat="sandwichs"><img loading="lazy" src="https://source.unsplash.com/500x650/?sandwich,bread" alt="Sandwich challa"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+          <div class="photo" data-cat="rooftop"><img loading="lazy" src="https://source.unsplash.com/500x500/?rooftop,sunset" alt="Rooftop"><div class="photo-overlay"><img src="assets/images/nomi/nomi-regale.svg" alt=""><span class="photo-bubble" data-i18n="bubble_valide">Je valide !</span></div></div>
+          <div class="photo" data-cat="ambiance"><img loading="lazy" src="https://source.unsplash.com/500x700/?mezze,table" alt="Mezze"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+          <div class="photo" data-cat="equipe"><img loading="lazy" src="https://source.unsplash.com/500x550/?chef,kitchen" alt="L'équipe"><div class="photo-overlay"><img src="assets/images/nomi/nomi-regale.svg" alt=""><span class="photo-bubble" data-i18n="bubble_valide">Je valide !</span></div></div>
+          <div class="photo" data-cat="sandwichs"><img loading="lazy" src="https://source.unsplash.com/500x600/?challah" alt="Challa"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+          <div class="photo" data-cat="rooftop"><img loading="lazy" src="https://source.unsplash.com/500x520/?terrace,evening" alt="Terrasse"><div class="photo-overlay"><img src="assets/images/nomi/nomi-regale.svg" alt=""><span class="photo-bubble" data-i18n="bubble_valide">Je valide !</span></div></div>
+          <div class="photo" data-cat="ambiance"><img loading="lazy" src="https://source.unsplash.com/500x680/?hummus,plate" alt="Houmous"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+          <div class="photo" data-cat="rooftop"><img loading="lazy" src="https://source.unsplash.com/500x560/?telaviv,sea" alt="Vue mer"><div class="photo-overlay"><img src="assets/images/nomi/nomi-regale.svg" alt=""><span class="photo-bubble" data-i18n="bubble_valide">Je valide !</span></div></div>
+          <div class="photo" data-cat="sandwichs"><img loading="lazy" src="https://source.unsplash.com/500x500/?falafel" alt="Falafel"><div class="photo-overlay"><img src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span class="photo-bubble" data-i18n="bubble_miam">Miam !</span></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse photo">
+    <button class="lb-close" aria-label="Fermer">×</button>
+    <button class="lb-prev" aria-label="Précédent">‹</button>
+    <img src="" alt="">
+    <button class="lb-next" aria-label="Suivant">›</button>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><img src="assets/images/logo/sheva-logo.svg" alt="SHEVA" style="filter:brightness(0) invert(1);height:42px"><p class="footer-signature script" data-i18n="footer_signature">Plein d'amour, plein de goût. ♥</p></div>
+      <div><h4 data-i18n="footer_horaires">Horaires</h4><p data-i18n="footer_hours_day">Snack challa : 10h – 16h</p><p data-i18n="footer_hours_eve">Rooftop & mezze : 18h – minuit</p></div>
+      <div><h4 data-i18n="footer_contact">Contact</h4><p><a href="mailto:hello@sheva.com">hello@sheva.com</a></p></div>
+      <div style="display:flex;align-items:flex-end"><img class="footer-nomi" src="assets/images/nomi/nomi-marche.svg" alt="Nomi"></div>
+    </div>
+    <div class="footer-bottom">© 2026 SHEVA — Day Seven, Every Day</div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

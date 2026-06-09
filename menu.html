@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Menu — SHEVA</title>
+  <meta name="description" content="La carte de Sheva : sandwichs signatures, système Fais ton Sheva, mezze du soir, douceurs et boissons. Challa fraîche faite maison.">
+  <meta property="og:title" content="Le Menu — SHEVA">
+  <meta property="og:description" content="Fais ton Sheva, ou laisse-toi tenter par nos signatures.">
+  <link rel="icon" href="assets/images/nomi/nomi-head.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><img src="assets/images/nomi/nomi-full-body.svg" alt=""><div class="loader-bar"><span></span></div><p data-i18n="loading">Challa en préparation…</p></div>
+
+  <header class="nav">
+    <a class="nav-logo" href="index.html" aria-label="Accueil SHEVA"><img src="assets/images/logo/sheva-logo.svg" alt="SHEVA"></a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links">
+      <a href="notre-histoire.html" data-i18n="nav_histoire">Notre Histoire</a>
+      <a href="menu.html" aria-current="page" data-i18n="nav_menu">Le Menu</a>
+      <a href="reservations.html" data-i18n="nav_reservations">Réservations</a>
+      <a href="galerie.html" data-i18n="nav_galerie">Galerie</a>
+      <div class="lang-toggle" role="group" aria-label="Langue"><button data-lang="fr">FR</button><span aria-hidden="true">/</span><button data-lang="en">EN</button></div>
+      <a href="reservations.html" class="btn btn-primary"><img class="nomi-icon" src="assets/images/nomi/nomi-head.svg" alt=""><span data-i18n="nav_reserver">Réserver</span> →</a>
+      <img class="nav-mobile-nomi" src="assets/images/nomi/nomi-full-body.svg" alt="">
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h1 data-i18n="menu_hero_title">La Carte</h1>
+      <p class="lead" style="margin:1rem auto 0" data-i18n="menu_hero_sub">Fais ton Sheva, ou laisse-toi tenter par nos signatures.</p>
+    </section>
+
+    <section class="section bg-creme" style="padding-top:2rem">
+      <div class="container">
+        <div class="tabs" role="tablist">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="panel-sandwichs" data-i18n="tab_sandwichs">Sandwichs</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="panel-mezze" data-i18n="tab_mezze">Mezze du soir</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="panel-douceurs" data-i18n="tab_douceurs">Douceurs</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="panel-boissons" data-i18n="tab_boissons">Boissons</button>
+        </div>
+
+        <!-- ===== SANDWICHS ===== -->
+        <div class="tab-panel active" id="panel-sandwichs" role="tabpanel">
+          <div class="grid grid-3">
+            <!-- TODO: prix définitifs à valider · photos réelles -->
+            <article class="card"><div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Nomi"><img class="card-nomi" src="assets/images/nomi/nomi-regale.svg" alt=""></div><div class="card-body"><h3>Le Nomi</h3><p class="compo">Challa nature · houmous · aubergine confite · œuf mollet · zaatar</p><span class="price">9,50 €</span></div></article>
+            <article class="card"><div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Shabbat King"><img class="card-nomi" src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""></div><div class="card-body"><h3>Le Shabbat King</h3><p class="compo">Challa sésame · poulet rôti · poivrons grillés · feta · tahini</p><span class="price">11,50 €</span></div></article>
+            <article class="card"><div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Kikar"><img class="card-nomi" src="assets/images/nomi/nomi-marche.svg" alt=""></div><div class="card-body"><h3>Le Kikar <small style="color:var(--bleu-bebe)">(place)</small></h3><p class="compo">Challa nature · shawarma bœuf · salade · tomates · sauce blanche</p><span class="price">12 €</span></div></article>
+            <article class="card"><div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Rooftop"><img class="card-nomi" src="assets/images/nomi/nomi-chill.svg" alt=""></div><div class="card-body"><h3>Le Rooftop</h3><p class="compo">Challa zaatar · feta · tomates confites · basilic · citron confit · roquette</p><span class="price">10 €</span></div></article>
+            <article class="card"><div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Neshama"><img class="card-nomi" src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""></div><div class="card-body"><h3>Le Neshama <small style="color:var(--bleu-bebe)">(végé)</small></h3><p class="compo">Challa pistache · labneh · betterave rôtie · grenade · menthe · miel</p><span class="price">10,50 €</span></div></article>
+            <article class="card"><div class="card-media"><img loading="lazy" src="assets/images/placeholders/sandwich.svg" alt="Le Guilgoul"><img class="card-nomi" src="assets/images/nomi/nomi-regale.svg" alt=""></div><div class="card-body"><h3>Le Guilgoul <small style="color:var(--bleu-bebe)">(retour)</small></h3><p class="compo">Challa nature · thon · harissa maison · concombre · câpres</p><span class="price">9 €</span></div></article>
+          </div>
+
+          <!-- ===== FAIS TON SHEVA ===== -->
+          <div style="margin-top:4rem">
+            <h2 class="text-center" data-i18n="builder_title">Fais ton Sheva</h2>
+            <div class="builder-layout" style="margin-top:2rem">
+              <div id="builder" class="builder">
+                <div class="builder-step">
+                  <h3><span class="step-num">1</span><span data-i18n="builder_step1">Choisis ta challa</span></h3>
+                  <div class="chips" id="challa-chips"></div>
+                </div>
+                <div class="builder-step">
+                  <h3><span class="step-num">2</span><span data-i18n="builder_step2">Choisis tes garnitures (max 4)</span></h3>
+                  <div class="chips" id="garniture-chips"></div>
+                  <p id="builder-max-note" class="tag" style="margin-top:1rem;visibility:hidden;background:var(--bourgogne);color:var(--creme)"></p>
+                </div>
+              </div>
+              <aside class="builder-summary">
+                <h4><span class="step-num" style="background:var(--bourgogne);color:var(--creme)">3</span> <span data-i18n="builder_step3">Ton Sheva</span></h4>
+                <p id="builder-resume" style="margin:1rem 0;color:var(--brun)" data-i18n="builder_empty">Compose ton sandwich…</p>
+                <p class="total" id="builder-total">0,00 €</p>
+                <button id="builder-order" class="btn btn-bourgogne" style="margin-top:1rem;width:100%;justify-content:center"><img class="nomi-icon" src="assets/images/nomi/nomi-head.svg" alt=""><span data-i18n="builder_order">Commander</span></button>
+              </aside>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== MEZZE ===== -->
+        <div class="tab-panel" id="panel-mezze" role="tabpanel">
+          <h2 class="text-center" data-i18n="mezze_title">Plateaux à partager</h2>
+          <div class="grid grid-3" style="margin-top:2rem">
+            <!-- TODO: prix définitifs -->
+            <article class="card"><div class="card-body"><h3>Le Classique</h3><p class="compo">Houmous · pita grillée · olives marinées · labneh</p><span class="price">18 €</span></div></article>
+            <article class="card"><div class="card-body"><h3>Le Végétarien</h3><p class="compo">Houmous · babaganoush · fattoush · falafel · pita</p><span class="price">22 €</span></div></article>
+            <article class="card"><div class="card-body"><h3>Le Complet</h3><p class="compo">Mezze, kibbeh, fromages du Moyen-Orient, pita à volonté</p><span class="price">29 €</span></div></article>
+          </div>
+          <h3 class="text-center" style="margin-top:3rem" data-i18n="mezze_carte_title">À la carte</h3>
+          <p class="text-center lead" style="margin:1rem auto">Houmous · babaganoush · labneh · kibbeh · fattoush · pita grillée<!-- TODO: prix à l'unité --></p>
+        </div>
+
+        <!-- ===== DOUCEURS ===== -->
+        <div class="tab-panel" id="panel-douceurs" role="tabpanel">
+          <h2 class="text-center" data-i18n="douceurs_title">Douceurs</h2>
+          <p class="text-center lead" style="margin:2rem auto">Challa chocolat · Challa pistache · Cookies maison · Baklava · Halva<!-- TODO: prix --></p>
+        </div>
+
+        <!-- ===== BOISSONS ===== -->
+        <div class="tab-panel" id="panel-boissons" role="tabpanel">
+          <h2 class="text-center" data-i18n="boissons_title">Boissons</h2>
+          <p class="text-center lead" style="margin:2rem auto">Limonades artisanales · Thé à la menthe · Café · Sodas<!-- TODO: prix --></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><img src="assets/images/logo/sheva-logo.svg" alt="SHEVA" style="filter:brightness(0) invert(1);height:42px"><p class="footer-signature script" data-i18n="footer_signature">Plein d'amour, plein de goût. ♥</p></div>
+      <div><h4 data-i18n="footer_horaires">Horaires</h4><p data-i18n="footer_hours_day">Snack challa : 10h – 16h</p><p data-i18n="footer_hours_eve">Rooftop & mezze : 18h – minuit</p></div>
+      <div><h4 data-i18n="footer_contact">Contact</h4><p><a href="mailto:hello@sheva.com">hello@sheva.com</a></p></div>
+      <div style="display:flex;align-items:flex-end"><img class="footer-nomi" src="assets/images/nomi/nomi-marche.svg" alt="Nomi"></div>
+    </div>
+    <div class="footer-bottom">© 2026 SHEVA — Day Seven, Every Day</div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/menu-builder.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservations — SHEVA</title>
+  <meta name="description" content="Réservez votre table à Sheva : terrasse mezze le soir, ou la table prestige du Salon Neshama. Places limitées.">
+  <meta property="og:title" content="Réservations — SHEVA">
+  <meta property="og:description" content="Une table en terrasse, ou le secret du Salon Neshama.">
+  <link rel="icon" href="assets/images/nomi/nomi-head.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><img src="assets/images/nomi/nomi-full-body.svg" alt=""><div class="loader-bar"><span></span></div><p data-i18n="loading">Challa en préparation…</p></div>
+
+  <header class="nav">
+    <a class="nav-logo" href="index.html" aria-label="Accueil SHEVA"><img src="assets/images/logo/sheva-logo.svg" alt="SHEVA"></a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links">
+      <a href="notre-histoire.html" data-i18n="nav_histoire">Notre Histoire</a>
+      <a href="menu.html" data-i18n="nav_menu">Le Menu</a>
+      <a href="reservations.html" aria-current="page" data-i18n="nav_reservations">Réservations</a>
+      <a href="galerie.html" data-i18n="nav_galerie">Galerie</a>
+      <div class="lang-toggle" role="group" aria-label="Langue"><button data-lang="fr">FR</button><span aria-hidden="true">/</span><button data-lang="en">EN</button></div>
+      <a href="reservations.html" class="btn btn-primary"><img class="nomi-icon" src="assets/images/nomi/nomi-head.svg" alt=""><span data-i18n="nav_reserver">Réserver</span> →</a>
+      <img class="nav-mobile-nomi" src="assets/images/nomi/nomi-full-body.svg" alt="">
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h1 data-i18n="resa_hero_title">Réservations</h1>
+      <p class="lead" style="margin:1rem auto 0" data-i18n="resa_hero_sub">Une table en terrasse, ou le secret du Salon Neshama.</p>
+    </section>
+
+    <!-- ===== RÉSERVATION STANDARD ===== -->
+    <section class="section bg-creme">
+      <div class="container" style="max-width:760px">
+        <h2 class="reveal" data-i18n="resa_std_title">Réserver une table (soir mezze)</h2>
+        <form class="form-grid reveal" data-demo style="margin-top:2rem" novalidate>
+          <div class="field"><label for="prenom" data-i18n="f_prenom">Prénom</label><input id="prenom" name="prenom" required></div>
+          <div class="field"><label for="nom" data-i18n="f_nom">Nom</label><input id="nom" name="nom" required></div>
+          <div class="field"><label for="email" data-i18n="f_email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="field"><label for="tel" data-i18n="f_tel">Téléphone</label><input id="tel" name="tel" type="tel"></div>
+          <div class="field"><label for="date" data-i18n="f_date">Date</label><input id="date" name="date" type="date" required></div>
+          <div class="field"><label for="heure" data-i18n="f_heure">Heure</label><input id="heure" name="heure" type="time" required></div>
+          <div class="field full"><label for="couverts" data-i18n="f_couverts">Nombre de couverts</label><input id="couverts" name="couverts" type="number" min="1" max="20" value="2"></div>
+          <div class="field full"><label for="message" data-i18n="f_message">Message</label><textarea id="message" name="message" rows="3"></textarea></div>
+          <div class="full"><button type="submit" class="btn btn-primary"><img class="nomi-icon" src="assets/images/nomi/nomi-pur-plaisir.svg" alt=""><span data-i18n="resa_confirm">Confirmer ma réservation</span></button></div>
+          <p class="full form-success tag" hidden style="background:var(--miel)">Merci ! Nomi a bien reçu ta demande 🎉 — TODO: envoi réel</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== SALON NESHAMA ===== -->
+    <section class="section bg-choco" style="text-align:center">
+      <div class="container" style="max-width:760px">
+        <p class="eyebrow" style="color:var(--miel)">Sur demande</p>
+        <h2 class="reveal" data-i18n="neshama_title">Le Salon Neshama</h2>
+        <p class="lead reveal" style="color:var(--creme);margin:1.5rem auto" data-i18n="neshama_desc">Cachée à l'intérieur, une table unique pour une expérience gastronomique immersive autour de la cuisine israélienne revisitée. Lumières tamisées, menu dégustation, service attentionné.</p>
+        <a href="mailto:neshama@sheva.com?subject=Demande%20Salon%20Neshama" class="btn btn-miel reveal"><span data-i18n="neshama_cta">Demander une table au Salon Neshama</span></a><!-- TODO: email réel -->
+        <p class="reveal" style="margin-top:1.5rem;color:var(--bleu-bebe)" data-i18n="neshama_note">Places très limitées · Sur demande uniquement</p>
+      </div>
+    </section>
+
+    <!-- ===== INFOS PRATIQUES + MAP ===== -->
+    <section class="section bg-pale">
+      <div class="container">
+        <h2 class="text-center reveal" data-i18n="infos_title">Infos pratiques</h2>
+        <div class="grid grid-2" style="margin-top:2rem;align-items:stretch">
+          <div class="reveal">
+            <h3 data-i18n="infos_horaires">Horaires</h3>
+            <p data-i18n="footer_hours_day">Snack challa : 10h – 16h</p>
+            <p data-i18n="footer_hours_eve">Rooftop & mezze : 18h – minuit</p>
+            <h3 style="margin-top:1.5rem" data-i18n="infos_adresse">Adresse</h3>
+            <p>123 rue à venir, Ville — TODO: adresse réelle</p>
+            <h3 style="margin-top:1.5rem" data-i18n="infos_acces">Accès & parking</h3>
+            <p>Parking à proximité · Accès PMR — TODO: préciser</p>
+          </div>
+          <!-- TODO: remplacer par une vraie carte Google Maps / OpenStreetMap embed -->
+          <div class="story-media reveal" style="aspect-ratio:auto;min-height:300px;display:flex;align-items:center;justify-content:center;background:var(--bleu-bebe);color:var(--creme)">
+            <p>Carte à intégrer — TODO</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><img src="assets/images/logo/sheva-logo.svg" alt="SHEVA" style="filter:brightness(0) invert(1);height:42px"><p class="footer-signature script" data-i18n="footer_signature">Plein d'amour, plein de goût. ♥</p></div>
+      <div><h4 data-i18n="footer_horaires">Horaires</h4><p data-i18n="footer_hours_day">Snack challa : 10h – 16h</p><p data-i18n="footer_hours_eve">Rooftop & mezze : 18h – minuit</p></div>
+      <div><h4 data-i18n="footer_contact">Contact</h4><p><a href="mailto:hello@sheva.com">hello@sheva.com</a></p></div>
+      <div style="display:flex;align-items:flex-end"><img class="footer-nomi" src="assets/images/nomi/nomi-marche.svg" alt="Nomi"></div>
+    </div>
+    <div class="footer-bottom">© 2026 SHEVA — Day Seven, Every Day</div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
