@@ -1,0 +1,6 @@
+<!-- TODO: Remplacer par le logo officiel fourni sheva_logo.png (logo SHEVA avec Nomi) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 70" width="220" height="70" role="img" aria-label="Logo SHEVA">
+  <text x="0" y="50" font-family="Georgia, 'Bembo', serif" font-size="48" letter-spacing="6" fill="#4B2614" font-weight="600">SHEVA</text>
+  <circle cx="205" cy="20" r="12" fill="#E4B15C"/>
+  <path d="M198 20 q7 -6 14 0" fill="none" stroke="#4B2614" stroke-width="2"/>
+</svg>

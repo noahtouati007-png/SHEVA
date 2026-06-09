@@ -1,0 +1,8 @@
+<!-- TODO: Remplacer par une vraie photo du sandwich (WebP + fallback JPG) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Photo à venir">
+  <rect width="400" height="300" fill="#F3F4FA"/>
+  <path d="M90 170 q110 -70 220 0 q0 30 -110 30 q-110 0 -110 -30Z" fill="#E4B15C"/>
+  <path d="M110 175 q90 30 180 0" fill="none" stroke="#683E26" stroke-width="4"/>
+  <circle cx="150" cy="150" r="3" fill="#683E26"/><circle cx="200" cy="142" r="3" fill="#683E26"/><circle cx="250" cy="150" r="3" fill="#683E26"/>
+  <text x="200" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#9FB0C5">Photo à venir · TODO</text>
+</svg>

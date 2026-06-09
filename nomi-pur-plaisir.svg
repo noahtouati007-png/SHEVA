@@ -1,0 +1,11 @@
+<!-- TODO: Remplacer par la pose fournie "Un pur plaisir" (sourire immense) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Nomi, un pur plaisir">
+  <ellipse cx="100" cy="190" rx="50" ry="48" fill="#E4B15C"/>
+  <circle cx="100" cy="100" r="68" fill="#FCE9C8"/>
+  <g fill="#4B2614"><circle cx="58" cy="62" r="17"/><circle cx="84" cy="46" r="19"/><circle cx="116" cy="46" r="19"/><circle cx="142" cy="62" r="17"/></g>
+  <circle cx="66" cy="118" r="12" fill="#F2B8A2" opacity="0.7"/>
+  <circle cx="134" cy="118" r="12" fill="#F2B8A2" opacity="0.7"/>
+  <circle cx="80" cy="98" r="7" fill="#4B2614"/>
+  <circle cx="120" cy="98" r="7" fill="#4B2614"/>
+  <path d="M68 118 Q100 158 132 118 Q100 132 68 118 Z" fill="#8B1E2D" stroke="#4B2614" stroke-width="3"/>
+</svg>

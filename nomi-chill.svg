@@ -1,0 +1,11 @@
+<!-- TODO: Remplacer par la pose fournie "Le bonheur en mode chill" (assis détendu) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Nomi en mode chill">
+  <ellipse cx="100" cy="200" rx="62" ry="40" fill="#E4B15C"/>
+  <circle cx="100" cy="105" r="66" fill="#FCE9C8"/>
+  <g fill="#4B2614"><circle cx="58" cy="68" r="17"/><circle cx="84" cy="52" r="19"/><circle cx="116" cy="52" r="19"/><circle cx="142" cy="68" r="17"/></g>
+  <circle cx="66" cy="122" r="12" fill="#F2B8A2" opacity="0.7"/>
+  <circle cx="134" cy="122" r="12" fill="#F2B8A2" opacity="0.7"/>
+  <path d="M72 104 Q82 98 92 104" fill="none" stroke="#4B2614" stroke-width="4" stroke-linecap="round"/>
+  <path d="M108 104 Q118 98 128 104" fill="none" stroke="#4B2614" stroke-width="4" stroke-linecap="round"/>
+  <path d="M82 128 Q100 144 118 128" fill="none" stroke="#4B2614" stroke-width="5" stroke-linecap="round"/>
+</svg>
